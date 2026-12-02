@@ -33,6 +33,11 @@ android {
     buildFeatures {
         viewBinding true
     }
+    sourceSets {
+        main {
+            jniLibs.srcDirs = ['src/main/Jnilibs']
+        }
+    }
 }
 
 dependencies {
